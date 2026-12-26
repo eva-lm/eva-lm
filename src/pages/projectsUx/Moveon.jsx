@@ -60,13 +60,13 @@ const Moveon = () => {
                   <p className="fs-4 fw-light">“Move your way”</p>
                   <p>
                     <b>Desafío: </b>Diseñar una web-app que permita a los
-                    usuarios comprar ropa deportiva en línea
+                    usuarios comprar ropa deportiva en línea.
                   </p>
 
                   <p>
                     <b>Estado inicial: </b>El proyecto se encuentra en una fase
-                    inicial (idea). Marca, colores corporativos y diseño, sin
-                    definir. Su mercado se desarrolla en la Península Ibérica.
+                    inicial (idea). Su marca, colores corporativos y diseño, están aún sin
+                    definir.
                   </p>
                   <p>
                     <b>Tipo de proyecto: </b>
@@ -253,15 +253,7 @@ const Moveon = () => {
                               href="#sitemap"
                               onClick={(e) => irASeccion(e, "sitemap")}
                             >
-                              3.2 Sitemap
-                            </a>
-                          </li>
-                          <li>
-                            <a
-                              href="#diagrama-flujo"
-                              onClick={(e) => irASeccion(e, "diagrama-flujo")}
-                            >
-                              3.3 Diagrama de flujo
+                              3.2 Sitemap y Diagrama de flujo
                             </a>
                           </li>
                           <li>
@@ -373,11 +365,9 @@ const Moveon = () => {
                     <p>
                       Un cliente del sector retail especializado en ropa y
                       equipamiento deportivo, que tras analizar las tendencias
-                      actuales de consumo digital y el crecimiento del eCommerce
-                      en el sector deportivo considera que existe una clara
+                      actuales de consumo digital y el crecimiento del eCommerce considera que existe una clara
                       oportunidad de mercado para el desarrollo de una
-                      aplicación que permita a los usuarios comprar ropa
-                      deportiva online de forma ágil, intuitiva y personalizada.
+                      aplicación que permita a los usuarios comprar sus productos.
                     </p>
                   </div>
                   <div className="mt-3 vision-general-container p-4">
@@ -395,12 +385,12 @@ const Moveon = () => {
                     <h3 className="fs-5">SOLUCIÓN</h3>
                     <p>
                       Para lograr esto, se llevará a cabo un análisis de la
-                      competencia, se harán entrevistas a entrevistas con los
+                      competencia, se harán entrevistas con distintos
                       usuarios para obtener información sobre el comportamiento
-                      y las preferencias de los usuarios. Esta retroalimentación
+                      y sus preferencias. Esta retroalimentación
                       informará a nuestra investigación de mercado, en la que
                       analizaremos las tendencias y las estrategias de la
-                      competencia para identificar oportunidades de
+                      competencia para identificar oportunidades de mejora y
                       diferenciación.
                     </p>
                   </div>
@@ -431,19 +421,12 @@ const Moveon = () => {
                       </p>
                       <ul className="border-left-sm p-2">
                         <li>
-                          {/* <a href="#analisis-competitivo">
-                            1.1 Análisis Competitivo
-                          </a> */}
                           1.1 Análisis Competitivo
                         </li>
                         <li>
-                          {/* <a href="#cuestionarios-usuario">
-                            1.2 Cuestionarios de Usuario
-                          </a> */}
                           1.2 Cuestionarios de Usuario
                         </li>
                         <li>
-                          {/* <a href="#user-persona">1.3 User Persona</a> */}
                           1.3 User Persona
                         </li>
                       </ul>
@@ -458,7 +441,7 @@ const Moveon = () => {
                     1.1- Análisis Competitivo
                   </h3>
                   <p>
-                    Para comenzar, se elabora un estudio previo de otras marcas
+                    Para comenzar, se elabora un<b> estudio previo de otras marcas </b>
                     y se llevan a cabo técnicas de investigación para conocer
                     bien a nuestro público objetivo.
                   </p>
@@ -472,30 +455,24 @@ const Moveon = () => {
                     insights que nos ayuden a diferenciarnos para poder ofrecer
                     una experiencia más eficiente y centrada en el usuario.
                   </p>
-                  <p>
-                    Tras analizar las diferentes aplicaciones y webs de la
-                    competencia, se han identificado una serie de patrones
-                    comunes y oportunidades de mejora relevantes para el
-                    desarrollo de nuestra aplicación.
-                  </p>
                   <p className="fw-bold mb-1">Insights clave:</p>
                   <ul className="list-square ps-3">
                     <li>
-                      Los usuarios están familiarizados con este tipo de apps
+                      Los usuarios están familiarizados con este tipo de apps.
                     </li>
                     <li>
                       La competencia es alta, por lo que la diferenciación es
-                      clave
+                      clave.
                     </li>
                     <li>
-                      La simplicidad y claridad serán factores determinantes
+                      La simplicidad y claridad serán factores determinantes.
                     </li>
                     <li>
                       La elección de talla es uno de los mayores problemas del
-                      sector
+                      sector.
                     </li>
                     <li>
-                      La personalización puede ser un elemento diferenciador
+                      La personalización puede ser un elemento diferenciador.
                     </li>
                   </ul>
                 </Col>
@@ -792,9 +769,7 @@ const Moveon = () => {
                       </li>
                       <li>
                         Un diseño fresco que sea accesible para todos los
-                        usuarios. Como elemento diferenciador, incluir guías de
-                        tallas lo más precisas posibles, composición de prendas,
-                        seguimiento real y buena atención al cliente.
+                        usuarios. Como elemento diferenciador, simplificar el proceso de compra, informar de composición de prendas, guía de tallas sencilla pero eficiente, seguimiento real y buena atención al cliente.
                       </li>
                     </ol>
                   </div>
@@ -825,19 +800,15 @@ const Moveon = () => {
                       </p>
                       <ul className="border-left-sm p-2">
                         <li>
-                          {/* <a href="#">2.1 Definición del problema</a> */}
                           2.1 Definición del problema
                         </li>
                         <li>
-                          {/* <a href="#">2.2 ¿Cómo podríamos...?</a> */}
                           2.2 ¿Cómo podríamos...?
                         </li>
                         <li>
-                          {/* <a href="#">2.3 Objetivos del proyecto</a> */}
                           2.3 Objetivos del proyecto
                         </li>
                         <li>
-                          {/* <a href="#">2.4 Hoja de ruta de características</a> */}
                           2.4 Hoja de ruta de características
                         </li>
                       </ul>
@@ -939,7 +910,7 @@ const Moveon = () => {
                       <b>Prioridad alta:</b>
                     </p>
                     <ul className="list-square ps-3">
-                      <li>Guía de tallas inteligente</li>
+                      <li>Guía de tallas eficiente</li>
                       <li>Disponibilidad en tienda</li>
                       <li>
                         Filtros claros de búsqueda (precio, talla, categoría)
@@ -986,9 +957,8 @@ const Moveon = () => {
                       </p>
                       <ul className="border-left-sm p-2">
                         <li>3.1 Card sorting</li>
-                        <li>3.2 Sitemap</li>
-                        <li>3.3 Diagrama de flujo</li>
-                        <li>3.4 Wireframes de baja fidelidad</li>
+                        <li>3.2 Sitemap y Diagrama de flujo</li>
+                        <li>3.3 Wireframes de baja fidelidad</li>
                       </ul>
                     </div>
                   </div>
@@ -1089,14 +1059,6 @@ const Moveon = () => {
                           </p>
                         </div>
                         <div className="w-md-50">
-                          {/* <picture className="img-container">
-                          <img
-                            className="d-md-none"
-                            src={cardSorting1}
-                            alt="resultado experimento de etiquetado usuario 1"
-                            width="350"
-                          />
-                          </picture> */}
                           <picture className="img-container">
                             <img
                               className=""
@@ -1177,11 +1139,11 @@ const Moveon = () => {
                             sencillo, agrupando los productos en categorías más
                             amplias y fácilmente reconocibles, creando
                             categorías sencillas pero relacionadas con su
-                            experiencia personal. a Nos comenta que organiza
+                            experiencia personal. Nos comenta que organiza
                             este tipo de ropa en función de sus actividades y en
                             su día a día, lo que refuerza la idea de que hay que
                             tener en cuenta los perfiles que usan la ropa
-                            deportiva como lifestyle. .
+                            deportiva como lifestyle.
                           </p>
                           <p>
                             <b>Recogida de datos:</b>
@@ -1221,24 +1183,17 @@ const Moveon = () => {
               <Row>
                 <Col>
                   <h3 id="sitemap" className="fs-4 mt-5 mb-3">
-                    3.2- Sitemap
+                    3.2- Sitemap y Diagrama de flujo
                   </h3>
                   <p>
-                    El diseño de este mapa del sitio es la representación visual
+                    El diseño del <b>sitemap</b> (mapa del sitio) es la representación visual
                     del ejercicio de clasificación de tarjetas, teniendo en
-                    cuenta también las funcionalidades que piden el briefing,
+                    cuenta también las funcionalidades que se piden el briefing,
                     más las que se han considerado necesarias. Podemos ver de
                     manera gráfica <b>cuántas pantallas</b> va a necesitar la
                     aplicación y su jerarquía.{" "}
                   </p>
-                </Col>
-              </Row>
-              <Row>
-                <Col>
-                  <h3 id="diagrama-flujo" className="fs-4 mt-5 mb-3">
-                    3.3- Diagrama de flujo{" "}
-                  </h3>
-                  <p>
+                                    <p>
                     Para definir la secuencia lógica de los pasos ordenados que
                     sigue el usuario para realizar distintas acciones se ha
                     creado un <b>flujo de navegación</b>. Este método nos
@@ -1249,7 +1204,7 @@ const Moveon = () => {
                     usuarios, detectar puntos de fricción y tomar decisiones de
                     diseño fundamentadas antes de la fase de desarrollo.{" "}
                   </p>
-                  <p className="mt-3">
+                    <p className="mt-3">
                     Puedes ver tanto el Sitemap como el Diagrama de flujo desde
                     este{" "}
                     <a
