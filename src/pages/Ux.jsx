@@ -5,10 +5,11 @@ import Button from 'react-bootstrap/Button';
 import Card from 'react-bootstrap/Card';
 import Image from 'react-bootstrap/Image';
 
-import "../Styles/Layout/Ux.scss";
+import "../Styles/Layout/Projects.scss";
 
 
 import { useNavigate } from "react-router-dom";
+import moveonPreview from "../img/ux-projects/moveon-preview.jpg";
 
 const Ux = () => {
     const navigate = useNavigate();
@@ -22,7 +23,9 @@ const Ux = () => {
 
 
   <div className="project-img">
-    {/* <img className='' src="" alt="" /> */}
+    <picture>
+ <img className='' src={moveonPreview} alt="" height="350" /> 
+    </picture>
   </div>
   <div className="d-flex flex-column justify-content-between align-items-start">
     <div>

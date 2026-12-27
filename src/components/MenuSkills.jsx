@@ -20,7 +20,7 @@ console.log("pathname:", pathname, "tabActiva:", tabActiva);
             className="nav-item"
             onClick={() => navigate("/ux-ui")}
           >
-            <a className={`nav-link px-5 mt-2 bg-change-first ${tabActiva === "ux-ui" ? "active" : ""}`}>
+            <a className={`nav-link px-5 mt-2 bg-change-first ${tabActiva === "ux-ui" || tabActiva === "ux-ui/moveon" ? "active" : ""}`}>
               UX/UI
             </a>
           </li>
