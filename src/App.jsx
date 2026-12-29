@@ -13,6 +13,7 @@ import Contact from "./pages/Contact";
 import Front from "./pages/Front";
 import Nutribite from "./pages/projectsUx/Nutribite";
 import Moveon from "./pages/projectsUx/Moveon";
+import Nekoramen from "./pages/projectsFront/Nekoramen"
 import Footer from "./Footer";
 import AboutMe from "./pages/AboutMe";
 
@@ -46,6 +47,7 @@ function App() {
               {/* PROYECTOS UX/UI */}
               <Route path="/ux-ui/moveon" element={<Moveon />} />
               <Route path="/ux-ui/nutribite" element={<Nutribite />} />
+              <Route path="/front-end/nekoramen" element={<Nekoramen />} />
             </Routes>
           </Container>
         </main>

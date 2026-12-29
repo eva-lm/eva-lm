@@ -29,9 +29,13 @@ $theme-colors: (
   "moveon-color": #c5ed68,
   "moveon-color-light": #f6fbdf,
   "moveon-color-dark": #196402,
+  "nekoramen-color": #d2312a,
+  "nekoramen-color-dark": #ac192c,
+  "nekoramen-color-light": #f2a46f,
 );
 
-.btn-primary {
+.btn-primary,
+.btn-secondary {
   color: #ffffff !important;
 }
 body {
@@ -48,6 +52,12 @@ p ul ol li {
 }
 .border-top-primary-light {
   border-top: 1.3px solid map-get($theme-colors, "primary-light");
+}
+.border-bottom-secondary-light {
+  border-bottom: 1.3px solid map-get($theme-colors, "secondary-light");
+}
+.border-top-secondary-light {
+  border-top: 1.3px solid map-get($theme-colors, "secondary-light");
 }
 
 .h-65 {

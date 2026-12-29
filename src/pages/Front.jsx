@@ -1,15 +1,13 @@
-import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 import Button from 'react-bootstrap/Button';
-import Card from 'react-bootstrap/Card';
-import Image from 'react-bootstrap/Image';
+
 
 import "../Styles/Layout/Projects.scss";
 
 
 import { useNavigate } from "react-router-dom";
-import moveonPreview from "../img/ux-projects/moveon-preview.jpg";
+import nekoramenPreview from "../img/ux-projects/nekoramen-preview.jpg";
 
 const Front = () => {
     const navigate = useNavigate();
@@ -24,15 +22,15 @@ const Front = () => {
 
   <div className="project-img">
     <picture>
- <img className='' src={moveonPreview} alt="" height="350" /> 
+ <img className='' src={nekoramenPreview} alt="" height="350" /> 
     </picture>
   </div>
   <div className="d-flex flex-column justify-content-between align-items-start">
     <div>
   <h3 className='fs-5'>Neko Ramen</h3>
-<p>Diseño de app móvil que permita a los usuarios comprar ropa deportiva en línea. En este proyecto se desarrolla un eCommerce que permita a los usuarios comprar de forma ágil, intuitiva y personalizada</p>
+<p>Web responsive para un restaurante japonés.</p>
     </div>
-<Button className="mt-3" variant="secondary" onClick={() => navigate("/ux-ui/moveon")}>Ver proyecto</Button>
+<Button className="mt-3" variant="secondary" onClick={() => navigate("/front-end/nekoramen")}>Ver proyecto</Button>
   </div>
     </div>
 </div>
@@ -46,7 +44,7 @@ const Front = () => {
   <div className="d-flex flex-column justify-content-between align-items-start">
     <div>
   <h3 className='fs-5'>Pokemon</h3>
-<p>Diseño de un webApp de comida saludable a domicilio</p>
+<p>....</p>
     </div>
  <Button variant="primary" onClick={() => navigate("/ux-ui/nutribite")}>Ver proyecto</Button>
   </div>

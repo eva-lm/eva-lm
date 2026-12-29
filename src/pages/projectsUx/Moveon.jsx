@@ -33,7 +33,7 @@ const Moveon = () => {
     }
   };
   return (
-    <section className="mt-4 moveon">
+    <section className="mt-4 project-detail moveon">
       <Row>
         <Col>
           <div>

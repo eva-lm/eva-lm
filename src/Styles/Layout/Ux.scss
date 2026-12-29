@@ -1,22 +1,97 @@
 @import "../custom.scss";
 
-.moveon {
+.project-detail {
   a {
     transition:
       transform 0.2s ease,
       background-color 0.2s ease;
-    color: map-get($theme-colors, "moveon-color-dark");
+    color: var(--project-color);
     font-weight: 500;
-  }
-  a {
+
     &:hover {
-      color: darken(
-        map-get($theme-colors, "moveon-color-dark"),
-        10%
-      ) !important;
+      color: var(--project-color-hover) !important;
+    }
+  }
+  article {
+    margin-bottom: 3.5rem;
+
+    h3 {
+      color: var(--project-color) !important;
+    }
+
+    h4 {
+      color: var(--project-color-light) !important;
+    }
+  }
+  .img-container {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+    img {
+      object-fit: contain;
+      max-height: 100%;
+      width: 100%;
+    }
+  }
+  .bg-decoration {
+    background-color: var(--project-bg);
+    border-radius: 0 100% 100% 0;
+    height: 60vh;
+    p {
+      background-color: rgba(232, 232, 255, 0.745);
+      top: 20px;
+      left: 20px;
+      border-radius: 8px;
+      padding: 0 5px;
     }
   }
 }
+.moveon {
+  --project-color: #{map-get($theme-colors, "moveon-color-dark")};
+  --project-color-hover: #{darken(
+      map-get($theme-colors, "moveon-color-dark"),
+      10%
+    )};
+  --project-color-light: #{lighten(
+      map-get($theme-colors, "moveon-color-dark"),
+      9%
+    )};
+  --project-bg: #{map-get($theme-colors, "moveon-color")};
+}
+
+.nekoramen {
+  --project-color: #{map-get($theme-colors, "nekoramen-color-dark")};
+  --project-color-hover: #{darken(
+      map-get($theme-colors, "nekoramen-color-dark"),
+      10%
+    )};
+  --project-color-light: #{lighten(
+      map-get($theme-colors, "nekoramen-color-dark"),
+      9%
+    )};
+  --project-bg: #{map-get($theme-colors, "nekoramen-color")};
+}
+.img-header-moveon {
+  min-width: 350px;
+}
+
+.moveon {
+  --project-color: #{map-get($theme-colors, "moveon-color-dark")};
+  --project-color-hover: #{darken(
+      map-get($theme-colors, "moveon-color-dark"),
+      10%
+    )};
+}
+
+.nekoramen {
+  --project-color: #{map-get($theme-colors, "nekoramen-color")};
+  --project-color-hover: #{darken(
+      map-get($theme-colors, "nekoramen-color"),
+      10%
+    )};
+}
+
 .design-thinking-container {
   ul {
     > li {
@@ -78,6 +153,7 @@
     min-width: 350px;
   }
 }
+
 .list-square li {
   list-style-type: square !important;
 }
@@ -88,9 +164,6 @@
   border-left: solid 5px map-get($theme-colors, "moveon-color-dark");
 }
 
-// .border-left-sm {
-//   border-left: solid 1px map-get($theme-colors, "moveon-color-dark");
-// }
 .border-left-sm {
   position: relative;
   &::before,
@@ -120,30 +193,6 @@
   }
 }
 
-.moveon {
-  article {
-    margin-bottom: 3.5rem;
-    h3 {
-      color: map-get($theme-colors, "moveon-color-dark") !important;
-    }
-    h4 {
-      color: lighten(
-        map-get($theme-colors, "moveon-color-dark"),
-        9%
-      ) !important;
-    }
-  }
-  .img-container {
-    justify-content: center;
-    align-items: center;
-    display: flex;
-  }
-  .img-container img {
-    object-fit: contain;
-    max-height: 100%;
-    width: 100%;
-  }
-}
 @media (width >= 768px) {
   .project-img {
     height: 150px;
@@ -152,19 +201,4 @@
 }
 
 @media (width >= 1200px) {
-}
-.bg-decoration {
-  background-color: map-get($theme-colors, "moveon-color");
-  border-radius: 0 100% 100% 0;
-  height: 60vh;
-  p {
-    background-color: rgba(232, 232, 255, 0.745);
-    top: 20px;
-    left: 20px;
-    border-radius: 8px;
-    padding: 0 5px;
-  }
-}
-.img-header-moveon {
-  min-width: 350px;
 }
