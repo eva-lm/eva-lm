@@ -7,7 +7,7 @@ import "../Styles/Layout/Projects.scss";
 
 
 import { useNavigate } from "react-router-dom";
-import nekoramenPreview from "../img/ux-projects/nekoramen-preview.jpg";
+import nekoramenPreview from "../img/front-projects/nekoramen-preview.jpg";
 
 const Front = () => {
     const navigate = useNavigate();
