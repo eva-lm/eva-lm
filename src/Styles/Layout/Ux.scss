@@ -1,5 +1,31 @@
 @import "../custom.scss";
 
+.moveon {
+  --project-color: #{map-get($theme-colors, "moveon-color-dark")};
+  --project-color-hover: #{darken(
+      map-get($theme-colors, "moveon-color-dark"),
+      10%
+    )};
+  --project-color-light: #{lighten(
+      map-get($theme-colors, "moveon-color-dark"),
+      9%
+    )};
+  --project-bg: #{map-get($theme-colors, "moveon-color")};
+}
+
+.nekoramen {
+  --project-color: #{map-get($theme-colors, "nekoramen-color")};
+  --project-color-hover: #{darken(
+      map-get($theme-colors, "nekoramen-color-dark"),
+      10%
+    )};
+  --project-color-light: #{lighten(
+      map-get($theme-colors, "nekoramen-color-dark"),
+      9%
+    )};
+  --project-bg: #{map-get($theme-colors, "nekoramen-color-light")};
+}
+
 .project-detail {
   a {
     transition:
@@ -36,8 +62,7 @@
   }
   .bg-decoration {
     background-color: var(--project-bg);
-    border-radius: 0 30% 30% 0;
-    height: 60vh;
+    border-radius: 0 20% 20% 0;
     p {
       background-color: rgba(232, 232, 255, 0.745);
       top: 20px;
@@ -47,31 +72,7 @@
     }
   }
 }
-.moveon {
-  --project-color: #{map-get($theme-colors, "moveon-color-dark")};
-  --project-color-hover: #{darken(
-      map-get($theme-colors, "moveon-color-dark"),
-      10%
-    )};
-  --project-color-light: #{lighten(
-      map-get($theme-colors, "moveon-color-dark"),
-      9%
-    )};
-  --project-bg: #{map-get($theme-colors, "moveon-color")};
-}
 
-.nekoramen {
-  --project-color: #{map-get($theme-colors, "nekoramen-color-light")};
-  --project-color-hover: #{darken(
-      map-get($theme-colors, "nekoramen-color-dark"),
-      10%
-    )};
-  --project-color-light: #{lighten(
-      map-get($theme-colors, "nekoramen-color-dark"),
-      9%
-    )};
-  --project-bg: #{map-get($theme-colors, "nekoramen-color-light")};
-}
 .img-header-moveon {
   min-width: 350px;
 }
@@ -116,10 +117,18 @@
   background: linear-gradient(90deg, #f6fbdf 0%, #ffffff 100%);
   border-radius: 28px;
 }
+.descripción-proyecto-container {
+  background: linear-gradient(90deg, #fbe5df 0%, #ffffff 100%);
+  border-radius: 28px;
+}
 
 .gray-container {
   background: linear-gradient(90deg, #f5f4fd 0%, #efeef1 100%);
   border-radius: 28px;
+}
+.enlaces-container {
+  background-color: map-get($theme-colors, "nekoramen-color-bg");
+  border-radius: 38px 0;
 }
 
 .text-title-decoration {

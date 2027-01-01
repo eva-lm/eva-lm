@@ -1,8 +1,9 @@
 import Container from "react-bootstrap/Container";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
-import Button from "react-bootstrap/Button";
 import { BsBoxArrowUpRight } from "react-icons/bs";
+import { Link } from "react-router-dom";
+import { BsArrowLeft } from "react-icons/bs";
 
 import imgHeaderMoveon from "../../img/ux-projects/moveon/header-moveon.png";
 import imgAnalisis from "../../img/ux-projects/moveon/analisis.svg";
@@ -34,11 +35,17 @@ const Moveon = () => {
   };
   return (
     <section className="mt-4 project-detail moveon">
+            <div className="d-flex justify-content-end py-3">
+      <Link to="/ux-ui" className="d-inline-flex align-items-center gap-2">
+        <BsArrowLeft aria-hidden="true" />
+        <span>Volver a UX/UI</span>
+      </Link>
+            </div>
       <Row>
         <Col>
           <div>
             <article id="presentacion-moveon">
-              <Row className="d-md-flex gap-4 align-items-center">
+              <Row className="d-md-flex gap-4">
                 <Col className="mt-2 bg-decoration position-relative">
                   <p className="fs-6 font-mono position-absolute">
                     Case Study nº.1
@@ -92,7 +99,7 @@ const Moveon = () => {
             <article id="enlaces-rapidos">
               <Row className="bg-moveon-color-light mt-5">
                 <Col className="d-md-flex flex-column align-items-center justify-content-center py-3">
-                  <h2 className="fs-4 text-center">ENLACES RÁPIDOS</h2>
+                  <h2 className="fs-4 text-center">ENLACES</h2>
                   <div className="mt-3 enlaces-rapidos text-center">
                     <a
                       href="https://www.figma.com/board/GASLjIDLTc3OiyKpmYXFAM/Flujos-de-navegaci%C3%B3n?node-id=2029-525&t=tDx3NXkhLaQgljhH-1"

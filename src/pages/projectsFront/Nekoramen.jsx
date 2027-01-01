@@ -1,7 +1,8 @@
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
-import Button from "react-bootstrap/Button";
 import { BsBoxArrowUpRight } from "react-icons/bs";
+import { Link } from "react-router-dom";
+import { BsArrowLeft } from "react-icons/bs";
 
 import imgHeaderNekoramen from "../../img/front-projects/nekoramen/nekoramen-mock.png";
 
@@ -18,11 +19,17 @@ const Nekoramen = () => {
   };
   return (
     <section className="mt-4 project-detail nekoramen">
+      <div className="d-flex justify-content-end py-3">
+<Link to="/front-end" className="d-inline-flex align-items-center gap-2">
+  <BsArrowLeft aria-hidden="true" />
+  <span>Volver a Front-end</span>
+</Link>
+      </div>
       <Row>
         <Col>
           <div>
             <article id="presentacion-moveon">
-              <Row className="d-md-flex gap-4 align-items-center">
+              <Row className="d-md-flex gap-4">
                 <Col className="mt-2 bg-decoration position-relative">
                   <p className="fs-6 font-mono position-absolute">
                     Project nº.1
@@ -65,63 +72,89 @@ const Nekoramen = () => {
                   <p>
                     <b>Rol: </b>Maquetadora y diseñadora web
                   </p>
-                  {/* <p>
-                    <b>Herramientas: </b>Investigación, bocetos, Figma
-                  </p> */}
+                  {/* <div className="d-flex gap-3">
+                    <div className="btn btn-nekoramen-color">
+                    <a
+                      href="https://neko-ramen.netlify.app/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="d-inline-flex align-items-center gap-2 fs-6 fw-bold text-white text-decoration-none"
+                    >
+                      Ver web (Netlify)
+                    </a>
+                    </div>
+                                        <div className="btn btn-outline-nekoramen-color">
+                    <a
+                      href="https://neko-ramen.netlify.app/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="d-inline-flex align-items-center gap-2 fs-6 fw-bold text-decoration-none"
+                    >
+                    Ver código (GitHub)
+                    </a>
+                    </div>
+
+                  </div> */}
                 </Col>
               </Row>
             </article>
 
             <article id="enlaces-rapidos">
-              <Row className="bg-nekoramen-color-bg mt-5">
+              <Row className="enlaces-container mt-5">
                 <Col className="d-md-flex flex-column align-items-center justify-content-center py-3">
-                  <h2 className="fs-4 text-center">ENLACES RÁPIDOS</h2>
+                  <h2 className="fs-4 text-center">ENLACES </h2>
                   <div className="mt-3 enlaces-rapidos text-center">
+
                     <a
                       href="https://neko-ramen.netlify.app/"
                       target="_blank"
                       rel="noopener noreferrer"
-                      variant="outline-moveon-color-dark"
-                      className="d-inline-flex align-items-center gap-2 fs-6 fw-bold text-nekoramen-color-dark"
+                      className="d-inline-flex align-items-center gap-2 fs-6 fw-bold  mx-4"
                     >
-                     VER WEB{" "}
+                      Ver web (Netlify)
                       <BsBoxArrowUpRight size={16} aria-hidden="true" />
                     </a>
                     <a
-                      href="https://www.figma.com/design/tbWp51xWwgLV28UUm3tySj/Wireframes?node-id=0-1&t=PpfFYJBnY9Os4FUp-1"
+                      href="https://github.com/eva-lm/neko-ramen"
                       target="_blank"
                       rel="noopener noreferrer"
-                      variant="outline-moveon-color-dark"
-                      className="d-inline-flex align-items-center gap-2 fs-6 fw-bold text-moveon-color-dark mx-4"
+                      className="d-inline-flex align-items-center gap-2 fs-6 fw-bold me-4"
                     >
-                      WIREFRAMES{" "}
+                     Ver código (GitHub)
                       <BsBoxArrowUpRight size={16} aria-hidden="true" />
                     </a>
-                    <a
-                      href="https://www.figma.com/design/UD5Y5qB0r0e4ydBDwGj95S/Prototipo--Hi-Fi-?node-id=0-1&t=uMgUSAHyCT24w2Rh-1"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      variant="outline-moveon-color-dark"
-                      className="d-inline-flex align-items-center gap-2 fs-6 fw-bold text-moveon-color-dark me-4"
-                    >
-                      PROTOTIPO HI-FI{" "}
-                      <BsBoxArrowUpRight size={16} aria-hidden="true" />
-                    </a>
-                    <a
-                      href="https://www.figma.com/proto/UD5Y5qB0r0e4ydBDwGj95S/Prototipo--Hi-Fi-?node-id=2077-1344&p=f&viewport=1800%2C-403%2C0.19&t=CugwJjcKbUEm6XJm-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2077%3A1344&page-id=0%3A1&desktop-link-click-timestamp=1793898347646&desktop-ul-exp-bucket=po&desktop-ul-pref-conflict=1"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      variant="outline-moveon-color-dark"
-                      className="d-inline-flex align-items-center gap-2 fs-6 fw-bold text-moveon-color-dark"
-                    >
-                      PROTOTIPO INTERACTIVO{" "}
-                      <BsBoxArrowUpRight size={16} aria-hidden="true" />
-                    </a>
+
                   </div>
                 </Col>
               </Row>
             </article>
-
+            <article id="vision-general">
+              <Row className="mt-5">
+                <Col className="py-3">
+                  <h2 className="fs-4 text-uppercase text-center mb-4">
+                    Descripción del proyecto
+                  </h2>
+                  <div className="mt-3 descripción-proyecto-container p-4">
+                    <h3 className="fs-5">1. Arquitectura y UI</h3>
+                    <p>
+                      Sitio enfocado en mantener una base limpia y modular entre desarrollo y producción, con un workflow que evita residuos de compilación y soporta navegadores de los últimos 10 años. En la interfaz se combinan recortes poligonales con clip-path (inspirados en sellos), tabs y hovers sutiles, y una vista de detalle con dirección de arte adaptada a móvil y escritorio.
+                    </p>
+                  </div>
+                  <div className="mt-3 descripción-proyecto-container p-4">
+                    <h3 className="fs-5">2. Imágenes y rendimiento</h3>
+                    <p>
+                      Se trabajó la entrega multimedia sirviendo AVIF y WebP con fallback y variantes por densidad/ancho mediante Sharp, reduciendo el peso frente a los PNG originales. El objetivo fue mantener nitidez en portada, carta y banner sin penalizar la carga inicial.
+                    </p>
+                  </div>
+                  <div className="mt-3 descripción-proyecto-container p-4">
+                    <h3 className="fs-5">3. Accesibilidad y detalles técnicos</h3>
+                    <p>
+                      Se priorizó HTML semántico, textos alternativos descriptivos, contraste cuidado y evitar botones con enlaces anidados. El SVG de los kanjis se integró inline para animarlo con CSS y pausarlo automáticamente si el usuario tiene activada la reducción de movimiento.
+                    </p>
+                  </div>
+                </Col>
+              </Row>
+            </article>
 
           </div>
         </Col>

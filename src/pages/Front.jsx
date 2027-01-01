@@ -2,6 +2,9 @@ import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 import Button from 'react-bootstrap/Button';
 
+import { Link } from "react-router-dom";
+import { BsArrowLeft } from "react-icons/bs";
+
 
 import "../Styles/Layout/Projects.scss";
 
@@ -13,6 +16,12 @@ const Front = () => {
     const navigate = useNavigate();
   return (
       <section className="mt-5">
+              <div className="d-flex justify-content-end py-1">
+        <Link to="/" className="d-inline-flex align-items-center gap-2 text-secondary">
+          <BsArrowLeft aria-hidden="true" />
+          <span>Volver Inicio</span>
+        </Link>
+              </div>
        <h1>Proyectos <span class="text-secondary">Front-end</span></h1>
       <Row>
         <Col>
@@ -34,22 +43,7 @@ const Front = () => {
   </div>
     </div>
 </div>
-<div className="project-item border-bottom-secondary-light py-3">
-  <div className="d-flex flex-column flex-md-row align-items-md-center gap-4">
 
-
-  <div className="project-img">
-    {/* <img className='' src="" alt="" /> */}
-  </div>
-  <div className="d-flex flex-column justify-content-between align-items-start">
-    <div>
-  <h3 className='fs-5'>Pokemon</h3>
-<p>....</p>
-    </div>
- <Button variant="primary" onClick={() => navigate("/ux-ui/nutribite")}>Ver proyecto</Button>
-  </div>
-    </div>
-</div>
     </Col>
       </Row>
       </section>  

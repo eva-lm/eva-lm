@@ -2,8 +2,8 @@ import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 import Button from 'react-bootstrap/Button';
-import Card from 'react-bootstrap/Card';
-import Image from 'react-bootstrap/Image';
+import { Link } from "react-router-dom";
+import { BsArrowLeft } from "react-icons/bs";
 
 import "../Styles/Layout/Projects.scss";
 
@@ -15,6 +15,12 @@ const Ux = () => {
     const navigate = useNavigate();
   return (
       <section className="mt-5">
+                      <div className="d-flex justify-content-end py-1">
+        <Link to="/" className="d-inline-flex align-items-center gap-2 text-primary">
+          <BsArrowLeft aria-hidden="true" />
+          <span>Volver Inicio</span>
+        </Link>
+              </div>
        <h1>Proyectos <span class="text-primary">UX/UI</span></h1>
       <Row>
         <Col>
@@ -36,12 +42,23 @@ const Ux = () => {
   </div>
     </div>
 </div>
-<div className="project-item border-bottom-primary-light py-3">
+    </Col>
+      </Row>
+      </section>  
+      );
+};
+
+export default Ux;
+
+
+
+/* <div className="project-item border-bottom-primary-light py-3">
   <div className="d-flex flex-column flex-md-row align-items-md-center gap-4">
 
 
   <div className="project-img">
-    {/* <img className='' src="" alt="" /> */}
+    {/* <img className='' src="" alt="" /> */
+    /*
   </div>
   <div className="d-flex flex-column justify-content-between align-items-start">
     <div>
@@ -51,11 +68,4 @@ const Ux = () => {
  <Button variant="primary" onClick={() => navigate("/ux-ui/nutribite")}>Ver proyecto</Button>
   </div>
     </div>
-</div>
-    </Col>
-      </Row>
-      </section>  
-      );
-};
-
-export default Ux;
+</div> */

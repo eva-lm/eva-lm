@@ -28,7 +28,7 @@ console.log("pathname:", pathname, "tabActiva:", tabActiva);
             className="nav-item mx-2"
             onClick={() => navigate("/front-end")}
           >
-            <a className={`nav-link px-5 mt-2 bg-change-second ${tabActiva === "front-end" ? "active" : ""}`}>
+            <a className={`nav-link px-5 mt-2 bg-change-second ${tabActiva === "front-end" || tabActiva === "front-end/nekoramen" ? "active" : ""}`}>
               Front-end
             </a>
           </li>
