@@ -16,7 +16,7 @@ const Ux = () => {
   return (
       <section className="mt-5">
                       <div className="d-flex justify-content-end py-1">
-        <Link to="/" className="d-inline-flex align-items-center gap-2 text-primary">
+        <Link to="/" className="d-inline-flex align-items-center gap-2 link-primary">
           <BsArrowLeft aria-hidden="true" />
           <span>Volver Inicio</span>
         </Link>

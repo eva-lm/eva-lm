@@ -27,17 +27,13 @@
 }
 
 .project-detail {
-  a {
-    transition:
-      transform 0.2s ease,
-      background-color 0.2s ease;
-    color: var(--project-color);
-    font-weight: 500;
+  // a {
+  //   color: var(--project-color);
 
-    &:hover {
-      color: var(--project-color-hover) !important;
-    }
-  }
+  //   &:hover {
+  //     color: var(--project-color-hover) !important;
+  //   }
+  // }
   article {
     margin-bottom: 3.5rem;
 
@@ -63,6 +59,7 @@
   .bg-decoration {
     background-color: var(--project-bg);
     border-radius: 0 20% 20% 0;
+    min-height: 50vh;
     p {
       background-color: rgba(232, 232, 255, 0.745);
       top: 20px;
@@ -118,7 +115,7 @@
   border-radius: 28px;
 }
 .descripción-proyecto-container {
-  background: linear-gradient(90deg, #fbe5df 0%, #ffffff 100%);
+  background: linear-gradient(90deg, #fbf4df 0%, #ffffff 100%);
   border-radius: 28px;
 }
 

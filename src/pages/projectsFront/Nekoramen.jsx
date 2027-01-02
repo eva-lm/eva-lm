@@ -20,7 +20,7 @@ const Nekoramen = () => {
   return (
     <section className="mt-4 project-detail nekoramen">
       <div className="d-flex justify-content-end py-3">
-<Link to="/front-end" className="d-inline-flex align-items-center gap-2">
+<Link to="/front-end" className="d-inline-flex align-items-center gap-2 link-secondary">
   <BsArrowLeft aria-hidden="true" />
   <span>Volver a Front-end</span>
 </Link>
@@ -103,13 +103,13 @@ const Nekoramen = () => {
               <Row className="enlaces-container mt-5">
                 <Col className="d-md-flex flex-column align-items-center justify-content-center py-3">
                   <h2 className="fs-4 text-center">ENLACES </h2>
-                  <div className="mt-3 enlaces-rapidos text-center">
+                  <div className="mt-3 enlaces-rapidos d-flex align-items-center justify-content-center gap-3">
 
                     <a
                       href="https://neko-ramen.netlify.app/"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="d-inline-flex align-items-center gap-2 fs-6 fw-bold  mx-4"
+                      className="d-inline-flex align-items-center gap-2 fs-6 fw-bold link-nekoramen-color"
                     >
                       Ver web (Netlify)
                       <BsBoxArrowUpRight size={16} aria-hidden="true" />
@@ -118,7 +118,7 @@ const Nekoramen = () => {
                       href="https://github.com/eva-lm/neko-ramen"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="d-inline-flex align-items-center gap-2 fs-6 fw-bold me-4"
+                      className="d-inline-flex align-items-center gap-2 fs-6 fw-bold link-nekoramen-color"
                     >
                      Ver código (GitHub)
                       <BsBoxArrowUpRight size={16} aria-hidden="true" />

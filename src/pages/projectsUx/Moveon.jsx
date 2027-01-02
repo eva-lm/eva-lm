@@ -36,7 +36,7 @@ const Moveon = () => {
   return (
     <section className="mt-4 project-detail moveon">
             <div className="d-flex justify-content-end py-3">
-      <Link to="/ux-ui" className="d-inline-flex align-items-center gap-2">
+      <Link to="/ux-ui" className="d-inline-flex align-items-center gap-2 link-primary">
         <BsArrowLeft aria-hidden="true" />
         <span>Volver a UX/UI</span>
       </Link>
@@ -642,7 +642,7 @@ const Moveon = () => {
                         href="https://docs.google.com/document/d/1lEsq6fh1mx6PwW8yXMZdn8ZI-5MZB5rgIeQFv_7vHUE/edit?usp=sharing"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="d-inline-flex align-items-center gap-1 fw-bold"
+                        className="link-moveon-color-dark d-inline-flex align-items-center gap-1 fw-bold"
                       >
                         propio cuestionario
                         <BsBoxArrowUpRight size={13} aria-hidden="true" />

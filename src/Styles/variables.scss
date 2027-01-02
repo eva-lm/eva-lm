@@ -26,6 +26,7 @@ body {
   font-family: $font-teachers !important;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  font-size: 1.12rem !important;
 }
 ul li {
   list-style: none;
@@ -34,7 +35,12 @@ ul li {
 ul {
   padding: 0 !important;
 }
-
+a {
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+  font-weight: 500;
+}
 // .nav,
 // .button,
 // .small-text {
